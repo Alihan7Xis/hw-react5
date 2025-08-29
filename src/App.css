@@ -1,0 +1,35 @@
+.add-product {
+  background: #b39ddb;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.product-form {
+  background: #b39ddb;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.form-control {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-control label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-control input {
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
